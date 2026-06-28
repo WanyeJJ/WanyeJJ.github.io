@@ -1,0 +1,924 @@
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    <meta charset="utf-8">
+    <title>Yeqiu Chen - Homepage</title>
+    <meta name="description" content="Personal homepage for Yeqiu Chen, working on large model acceleration, AI systems, and scientific computing.">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta property="og:site_name" content="Yeqiu Chen">
+    <meta property="og:title" content="Yeqiu Chen - Homepage">
+    <meta property="og:description" content="Personal homepage for Yeqiu Chen, working on large model acceleration, AI systems, and scientific computing.">
+    <meta property="og:type" content="website">
+    <script>
+      document.documentElement.className = document.documentElement.className.replace(/\bno-js\b/g, "") + " js ";
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Lora:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+      *, *:before, *:after {
+        box-sizing: border-box;
+      }
+
+      html {
+        background-color: #fff;
+        font-size: 15px;
+        min-height: 100%;
+        -webkit-text-size-adjust: 100%;
+        -ms-text-size-adjust: 100%;
+      }
+
+      body {
+        margin: 0;
+        padding: 0;
+        color: #141413;
+        font-family: "Lora", Georgia, serif;
+        line-height: 1.5;
+      }
+
+      a {
+        color: #224b8d;
+        text-decoration: none;
+      }
+
+      a:hover {
+        text-decoration: underline;
+      }
+
+      img {
+        max-width: 100%;
+        height: auto;
+        vertical-align: middle;
+        border: 0;
+      }
+
+      p {
+        margin-top: 0;
+        margin-bottom: 0.5em;
+      }
+
+      ul {
+        margin-block-start: 0.5em;
+        padding-inline-start: 2em;
+      }
+
+      ul li {
+        margin-bottom: 0.5em;
+      }
+
+      h1,
+      h2,
+      h3,
+      h4,
+      h5,
+      h6,
+      .masthead__menu-item,
+      .masthead__menu-item a,
+      .author__name,
+      .badge,
+      .paper-badge,
+      .news-date {
+        font-family: "Poppins", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+        font-weight: 600;
+      }
+
+      h1,
+      h2,
+      h3,
+      h4,
+      h5,
+      h6 {
+        margin: 1em 0 0.5em;
+        line-height: 1.2;
+      }
+
+      h1 {
+        font-size: 1.4em;
+      }
+
+      h2 {
+        font-size: 1.2em;
+      }
+
+      h3 {
+        font-size: 1em;
+      }
+
+      sup {
+        position: relative;
+        top: -0.5em;
+        font-size: 75%;
+        line-height: 0;
+        vertical-align: baseline;
+      }
+
+      .masthead {
+        position: relative;
+        border-bottom: 1px solid #f2f3f3;
+        background: #fff;
+        -webkit-animation: intro 0.3s both;
+        animation: intro 0.3s both;
+        z-index: 20;
+      }
+
+      .masthead__inner-wrap {
+        width: min(1320px, calc(100% - 40px));
+        max-width: none;
+        margin-left: auto;
+        margin-right: auto;
+        padding: 1em;
+        font-family: "Poppins", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+      }
+
+      .masthead__inner-wrap::after {
+        clear: both;
+        content: "";
+        display: table;
+      }
+
+      .masthead__menu {
+        float: left;
+        width: 100%;
+      }
+
+      .greedy-nav {
+        position: relative;
+        min-width: 250px;
+        background: #fff;
+      }
+
+      .greedy-nav a {
+        display: block;
+        margin: 0;
+        padding: 0.25rem 0;
+        color: #7a8288;
+        text-decoration: none;
+      }
+
+      .greedy-nav a:hover {
+        color: #000;
+      }
+
+      .greedy-nav button {
+        display: none;
+      }
+
+      .visible-links {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        align-items: center;
+        margin: 0;
+        padding: 0;
+        width: 100%;
+      }
+
+      .visible-links li {
+        display: block;
+        list-style: none;
+        margin-bottom: 0;
+        text-align: center;
+      }
+
+      .masthead__menu-item {
+        white-space: nowrap;
+      }
+
+      .masthead__menu-item a {
+        letter-spacing: 0.02em;
+      }
+
+      .masthead__menu-item--lg {
+        font-weight: 700;
+      }
+
+      #main {
+        width: min(1320px, calc(100% - 40px));
+        max-width: none;
+        margin-left: auto;
+        margin-right: auto;
+        padding-left: 1em;
+        padding-right: 1em;
+        -webkit-animation: intro 0.3s both;
+        animation: intro 0.3s both;
+        -webkit-animation-delay: 0.15s;
+        animation-delay: 0.15s;
+      }
+
+      #main::after {
+        clear: both;
+        content: "";
+        display: table;
+      }
+
+      .sidebar {
+        clear: both;
+        margin-bottom: 1em;
+      }
+
+      .profile_box {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .author__avatar,
+      .author__content,
+      .author__urls-wrapper {
+        width: 100%;
+      }
+
+      .author__avatar {
+        display: block;
+        margin-bottom: 1rem;
+      }
+
+      .author__avatar img,
+      img.author__avatar {
+        width: 110px;
+        height: 110px;
+        border-radius: 50%;
+        object-fit: cover;
+      }
+
+      .avatar-placeholder {
+        display: grid;
+        place-items: center;
+        width: 110px;
+        height: 110px;
+        border-radius: 50%;
+        color: #fff;
+        background: #00369f;
+        font-family: "Poppins", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+        font-size: 2rem;
+        font-weight: 700;
+        box-shadow: 0 3px 8px rgba(0, 0, 0, 0.18);
+      }
+
+      .author__content {
+        display: block;
+        padding-left: 0;
+        margin-bottom: 1rem;
+      }
+
+      .author__name {
+        margin: 0;
+        font-size: 1.25em;
+        line-height: 1.2;
+      }
+
+      .author__bio {
+        margin: 0.6em 0 0;
+        color: #7a8288;
+        font-size: 0.95em;
+      }
+
+      .author__urls-wrapper {
+        display: block;
+        margin-left: 0;
+      }
+
+      .author__urls {
+        display: block;
+        position: static;
+        margin: 0;
+        padding: 0;
+        border: 0;
+        background: transparent;
+        box-shadow: none;
+        list-style: none;
+        font-size: 0.9em;
+      }
+
+      .author__urls li {
+        display: flex;
+        align-items: center;
+        gap: 0.55rem;
+        margin-bottom: 0.45em;
+        white-space: nowrap;
+      }
+
+      .author__urls a {
+        color: inherit;
+        text-decoration: none;
+      }
+
+      .contact-icon {
+        display: inline-flex;
+        justify-content: center;
+        width: 1.35rem;
+      }
+
+      .contact-icon svg {
+        display: block;
+        width: 1.15rem;
+        height: 1.15rem;
+      }
+
+      .page {
+        margin-bottom: 2em;
+        padding-right: 0;
+      }
+
+      .page__inner-wrap {
+        float: left;
+        margin-top: 1em;
+        width: 100%;
+        clear: both;
+      }
+
+      .page__content {
+        font-size: 1em;
+      }
+
+      .page__content h1 {
+        margin-top: 2.25rem;
+        padding-bottom: 0.45rem;
+        border-bottom: 1px solid rgba(20, 20, 19, 0.08);
+      }
+
+      h1:before,
+      .anchor:before {
+        content: "";
+        display: block;
+        position: relative;
+        width: 0;
+        height: 2em;
+        margin-top: -2em;
+      }
+
+      .news-list {
+        position: relative;
+        margin-left: 0;
+        padding-left: 0;
+        list-style: none;
+      }
+
+      .news-list li {
+        display: grid;
+        grid-template-columns: 5.7rem 1fr;
+        gap: 0.85rem;
+        align-items: start;
+        margin: 0;
+        padding: 0.7rem 0;
+        border-bottom: 1px solid rgba(20, 20, 19, 0.06);
+      }
+
+      .news-date {
+        display: inline-flex;
+        justify-content: center;
+        padding: 0.18rem 0.45rem;
+        border-radius: 999px;
+        background: rgba(37, 99, 235, 0.1);
+        color: #1d4ed8;
+        font-size: 0.8em;
+        font-weight: 700;
+      }
+
+      .news-text {
+        min-width: 0;
+      }
+
+      .paper-box {
+        display: flex;
+        justify-content: left;
+        align-items: stretch;
+        flex-direction: row;
+        flex-wrap: wrap;
+        margin: 1.1rem 0;
+        padding: 1.1rem;
+        border: 1px solid rgba(20, 20, 19, 0.08);
+        border-radius: 8px;
+        background: rgba(255, 255, 255, 0.86);
+        box-shadow: 0 14px 34px rgba(20, 20, 19, 0.06);
+        transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease;
+      }
+
+      .paper-box:hover {
+        border-color: rgba(37, 99, 235, 0.18);
+        box-shadow: 0 18px 42px rgba(20, 20, 19, 0.1);
+        transform: translateY(-2px);
+      }
+
+      .paper-box .paper-box-image {
+        justify-content: center;
+        align-items: center;
+        display: flex;
+        width: 100%;
+        order: 2;
+      }
+
+      .paper-box .paper-box-image > div {
+        position: relative;
+        width: 100%;
+        max-width: 520px;
+      }
+
+      .project-figure {
+        display: grid;
+        place-items: center;
+        width: 100%;
+        aspect-ratio: 16 / 9;
+        padding: 1rem;
+        border: 1px solid rgba(20, 20, 19, 0.08);
+        border-radius: 6px;
+        background:
+          linear-gradient(135deg, rgba(37, 99, 235, 0.08), rgba(0, 54, 159, 0.16)),
+          #fff;
+        box-shadow: 0 8px 20px rgba(20, 20, 19, 0.12);
+        text-align: center;
+        color: #00369f;
+        font-family: "Poppins", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+        font-size: 1.1em;
+        font-weight: 700;
+      }
+
+      .paper-figure-image {
+        display: block;
+        width: 100%;
+        height: auto;
+        border: 1px solid rgba(20, 20, 19, 0.08);
+        border-radius: 6px;
+        background: #fff;
+        box-shadow: 0 8px 20px rgba(20, 20, 19, 0.12);
+        overflow: hidden;
+      }
+
+      .figure-contours {
+        aspect-ratio: 2.54 / 1;
+      }
+
+      .figure-arborkv {
+        aspect-ratio: 1.85 / 1;
+      }
+
+      .figure-vla {
+        aspect-ratio: 1.18 / 1;
+      }
+
+      .figure-mmpo {
+        aspect-ratio: 2.13 / 1;
+      }
+
+      .paper-box .paper-box-text {
+        max-width: 100%;
+        order: 1;
+      }
+
+      .paper-box .paper-box-text p:first-child strong {
+        font-size: 1.05em;
+        line-height: 1.35;
+      }
+
+      .paper-box .paper-box-text p:nth-child(3) a,
+      .paper-list-item p:last-child a {
+        display: inline-flex;
+        align-items: center;
+        min-height: 1.85rem;
+        margin: 0.15rem 0.2rem 0.15rem 0;
+        padding: 0.12rem 0.5rem;
+        border: 1px solid rgba(37, 99, 235, 0.16);
+        border-radius: 7px;
+        background: rgba(37, 99, 235, 0.06);
+        color: #1d4ed8;
+        font-family: "Poppins", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+        font-size: 0.85em;
+        text-decoration: none;
+      }
+
+      .badge {
+        position: absolute;
+        margin-top: 0.5em;
+        margin-left: -0.5em;
+        padding-left: 1rem;
+        padding-right: 1rem;
+        border-radius: 0 6px 6px 0;
+        color: white;
+        background-color: #00369f;
+        box-shadow: 0 8px 16px rgba(0, 54, 159, 0.18);
+        font-size: 0.8em;
+        z-index: 1;
+      }
+
+      .paper-highlight {
+        display: inline-flex;
+        align-items: center;
+        padding: 0.1rem 0.5rem;
+        margin-right: 0.5rem;
+        border-radius: 999px;
+        font-size: 0.8em;
+        letter-spacing: 0.05em;
+        text-transform: uppercase;
+        color: #d97757;
+        background: rgba(217, 119, 87, 0.1);
+        font-weight: 700;
+      }
+
+      .paper-note {
+        margin-top: 0.5rem;
+        font-size: 0.95em;
+        color: #4b5563;
+        font-style: italic;
+      }
+
+      .paper-list-item {
+        border: 1px solid rgba(20, 20, 19, 0.06);
+        border-left: 4px solid rgba(37, 99, 235, 0.35);
+        border-radius: 8px;
+        padding: 1rem 1rem 1rem 1.1rem;
+        margin-bottom: 1.5rem;
+        background: rgba(255, 255, 255, 0.78);
+        box-shadow: 0 10px 24px rgba(20, 20, 19, 0.04);
+      }
+
+      .other-pub-item {
+        border-left-width: 5px;
+        border-left-color: rgba(37, 99, 235, 0.34);
+        padding: 1.15rem 1.25rem 1.05rem;
+        background: #fff;
+      }
+
+      .other-pub-item p {
+        margin: 0.55rem 0;
+      }
+
+      .other-pub-title {
+        font-size: 1.03em;
+        line-height: 1.35;
+      }
+
+      .other-pub-authors {
+        font-size: 0.98em;
+      }
+
+      .other-pub-links {
+        margin-top: 0.75rem;
+      }
+
+      .paper-badge {
+        display: inline-block;
+        margin-right: 0.5rem;
+        padding: 0.1rem 0.45rem;
+        border-radius: 6px;
+        background: rgba(37, 99, 235, 0.1);
+        color: #1d4ed8;
+        font-size: 0.8em;
+        font-weight: 600;
+        letter-spacing: 0.05em;
+      }
+
+      .venue-badge {
+        display: inline-block;
+        margin-right: 0.65rem;
+        padding: 0.15rem 0.5rem;
+        border-radius: 7px;
+        background: #edf3ff;
+        color: #2563eb;
+        font-family: Georgia, "Times New Roman", Times, serif;
+        font-size: 0.86em;
+        font-weight: 800;
+        line-height: 1.15;
+        vertical-align: 0.08em;
+      }
+
+      .paper-link-button {
+        display: inline-flex;
+        align-items: center;
+        padding: 0.18rem 0.48rem;
+        border: 1px solid rgba(37, 99, 235, 0.2);
+        border-radius: 7px;
+        background: rgba(37, 99, 235, 0.04);
+        color: #2563eb;
+        font-family: "Poppins", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+        font-weight: 700;
+        text-decoration: none;
+      }
+
+      .author-role-badge {
+        display: inline-block;
+        margin-right: 0.65rem;
+        padding: 0.22rem 0.78rem 0.18rem;
+        border-radius: 999px;
+        background: #fbefec;
+        color: #dc7954;
+        font-family: Georgia, "Times New Roman", Times, serif;
+        font-size: 0.86em;
+        font-weight: 800;
+        letter-spacing: 0.035em;
+        line-height: 1;
+        vertical-align: 0.08em;
+      }
+
+      .placeholder {
+        color: #8b5e2b;
+      }
+
+      @-webkit-keyframes intro {
+        0% { opacity: 0; }
+        100% { opacity: 1; }
+      }
+
+      @keyframes intro {
+        0% { opacity: 0; }
+        100% { opacity: 1; }
+      }
+
+      @media (min-width: 48em) {
+        html {
+          font-size: 16px;
+        }
+
+        .paper-box .paper-box-image {
+          justify-content: left;
+          min-width: 200px;
+          max-width: 40%;
+          order: 1;
+        }
+
+        .paper-box .paper-box-text {
+          justify-content: left;
+          padding-left: 2em;
+          max-width: 60%;
+          order: 2;
+        }
+      }
+
+      @media (min-width: 57.8125em) {
+        .sidebar {
+          float: left;
+          width: calc(240px - 1em);
+          opacity: 1;
+          clear: both;
+        }
+
+        .sticky {
+          position: -webkit-sticky;
+          position: sticky;
+          top: 6em;
+        }
+
+        .page {
+          float: right;
+          width: calc(100% - 240px);
+          padding-left: 2em;
+        }
+      }
+
+      @media (max-width: 57.75em) {
+        .sidebar {
+          margin-top: 1.5em;
+        }
+
+        .profile_box {
+          display: grid;
+          grid-template-columns: 120px minmax(0, 1fr);
+          gap: 0 1rem;
+          align-items: start;
+        }
+
+        .author__avatar {
+          grid-row: span 2;
+        }
+      }
+
+      @media (max-width: 47.9375em) {
+        .masthead__inner-wrap {
+          padding: 0.8em 1em;
+        }
+
+        .visible-links {
+          display: block;
+          white-space: nowrap;
+          overflow-x: auto;
+          padding-bottom: 0.2rem;
+        }
+
+        .visible-links li {
+          display: inline-block;
+        }
+
+        .greedy-nav a {
+          margin: 0 0.8rem 0 0;
+        }
+
+        .masthead__menu-item--lg {
+          padding-right: 0.5em;
+        }
+
+        .profile_box {
+          grid-template-columns: 1fr;
+        }
+
+        .author__avatar img,
+        img.author__avatar,
+        .avatar-placeholder {
+          width: 96px;
+          height: 96px;
+        }
+
+        .news-list li {
+          grid-template-columns: 1fr;
+          gap: 0.35rem;
+        }
+
+        .news-date {
+          justify-content: flex-start;
+          width: fit-content;
+        }
+
+        .paper-box {
+          padding: 0.9rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="masthead">
+      <div class="masthead__inner-wrap">
+        <div class="masthead__menu">
+          <nav id="site-nav" class="greedy-nav" aria-label="Primary">
+            <button aria-label="Toggle navigation"><div class="navicon"></div></button>
+            <ul class="visible-links">
+              <li class="masthead__menu-item"><a href="#about-me" target="_self">About Me</a></li>
+              <li class="masthead__menu-item"><a href="#news" target="_self">News</a></li>
+              <li class="masthead__menu-item"><a href="#publications" target="_self">Publications</a></li>
+              <li class="masthead__menu-item"><a href="#educations" target="_self">Educations</a></li>
+            </ul>
+            <ul class="hidden-links hidden"></ul>
+          </nav>
+        </div>
+      </div>
+    </div>
+
+    <div id="main" role="main">
+      <div class="sidebar sticky">
+        <div class="profile_box" itemscope itemtype="http://schema.org/Person">
+          <div class="author__avatar">
+            <img src="images/avatar.jpg" alt="Yeqiu Chen">
+          </div>
+          <div class="author__content">
+            <h3 class="author__name" itemprop="name">Yeqiu Chen (陈叶秋)</h3>
+            <p class="author__bio">Ph.D. student at USTC, LAMI.</p>
+          </div>
+          <div class="author__urls-wrapper">
+            <ul class="author__urls social-icons">
+              <li>📍 Hefei, China</li>
+              <li><span class="contact-icon" aria-hidden="true">✉</span><a href="mailto:chenyeqiu5250@mail.ustc.edu.cn">Email</a></li>
+              <li><span class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" role="img" focusable="false"><path fill="currentColor" d="M12 .5C5.65.5.5 5.65.5 12c0 5.1 3.29 9.42 7.86 10.95.58.1.79-.25.79-.56v-2.17c-3.2.7-3.88-1.36-3.88-1.36-.52-1.32-1.28-1.67-1.28-1.67-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.75 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.56-.29-5.25-1.28-5.25-5.7 0-1.26.45-2.29 1.18-3.1-.12-.29-.51-1.46.11-3.05 0 0 .96-.31 3.16 1.18.92-.26 1.9-.38 2.88-.39.98 0 1.96.13 2.88.39 2.2-1.49 3.16-1.18 3.16-1.18.62 1.59.23 2.76.11 3.05.74.81 1.18 1.84 1.18 3.1 0 4.43-2.7 5.4-5.27 5.69.42.36.78 1.07.78 2.16v3.2c0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+              </span><a href="#">GitHub</a></li>
+              <li><span class="contact-icon" aria-hidden="true">🎓</span><a href="https://scholar.google.com/citations?user=Ae5fSugAAAAJ&hl=zh-CN">Google Scholar</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <article class="page" itemscope itemtype="http://schema.org/CreativeWork">
+        <meta itemprop="headline" content="About Yeqiu Chen">
+        <div class="page__inner-wrap">
+          <section class="page__content" itemprop="text">
+            <span class="anchor" id="about-me"></span>
+            <p>Hi there! I am <strong>Yeqiu Chen (陈叶秋)</strong>, a Ph.D. student at the University of Science and Technology of China, advised by <a href="https://scholar.google.com/citations?user=7sFMIKoAAAAJ&hl=zh-CN&oi=ao">Prof. Houqiang Li</a> and <a href="https://scholar.google.com/citations?user=FAAHjxsAAAAJ&hl=zh-CN&oi=ao">Prof. Jiajun Deng</a> at LAMI. My master's advisor is <a href="https://scholar.google.com/citations?user=OugG4dUAAAAJ&hl=zh-CN&oi=ao">Prof. Jie Wang</a>.</p>
+            <p>My current research focuses on <strong>inference acceleration for generative models</strong> and <strong>reinforcement learning for generative models</strong>, particularly in embodied AI and autonomous driving scenarios. My research interests also include LLM inference acceleration, LLM post-training, and AI agents. Previously, I worked on AI for scientific computing and AI4EDA.</p>
+            <p>I am open to collaborations on model training and efficient inference topics. Please feel free to contact me by <a href="mailto:chenyeqiu5250@mail.ustc.edu.cn">Email</a>.</p>
+
+            <h1 id="news">🔥 News</h1>
+            <ul class="news-list">
+              <li><span class="news-date">2026.06</span><span class="news-text">Released <a href="https://arxiv.org/pdf/2605.30159">MMPO</a>, a metacognitive memory policy optimization method for long-horizon LLM agents.</span></li>
+              <li><span class="news-date">2026.05</span><span class="news-text"><a href="https://arxiv.org/pdf/2511.01927">DeepContour</a>, a learning-guided contour construction method for fast large-scale generalized eigensolvers, and <a href="https://arxiv.org/pdf/2605.22106">ArborKV</a>, a structure-aware KV cache management method for tree-based LLM reasoning, are accepted to ICML 2026.</span></li>
+              <li><span class="news-date">2026.02</span><span class="news-text">Released <a href="https://ieeexplore.ieee.org/abstract/document/11539653">ACCO</a> and <a href="https://arxiv.org/pdf/2602.03507">FaithRL</a>.</span></li>
+              <li><span class="news-date">2026.01</span><span class="news-text"><a href="https://arxiv.org/pdf/2510.23215">SCSF</a> is accepted to ICLR 2026.</span></li>
+              <li><span class="news-date">2025.11</span><span class="news-text">Released <a href="https://arxiv.org/pdf/2511.16449">VLA-Pruner</a>, a visual token pruning method for efficient VLA inference.</span></li>
+            </ul>
+
+            <h1 id="publications">📝 Selected Publications</h1>
+            <div class="paper-box">
+              <div class="paper-box-image">
+                <div>
+                  <div class="badge">ICML 2026</div>
+                  <img class="paper-figure-image" src="images/learning-guided-contours.png" alt="Learning-Guided Integration Contours method figure">
+                </div>
+              </div>
+              <div class="paper-box-text">
+                <p><span class="author-role-badge">First Author</span><strong>Learning-Guided Integration Contours Construction for Fast Large-Scale Generalized Eigensolvers</strong></p>
+                <p><strong>Yeqiu Chen</strong><sup>*</sup>, Ziyan Liu<sup>*</sup>, Hong Wang<sup>†</sup>, Lei Liu</p>
+                <p>
+                  <a href="https://arxiv.org/pdf/2511.01927"><strong>[Paper]</strong></a>&nbsp;
+                  <a href="#"><strong>[Code]</strong></a>
+                </p>
+                <p class="paper-note"><strong>Summary.</strong> A hybrid deep learning framework for accelerating contour-integral-based generalized eigenvalue problem solving. The resume reports up to 5.63x end-to-end speedup while preserving numerical accuracy.</p>
+              </div>
+            </div>
+
+            <div class="paper-box">
+              <div class="paper-box-image">
+                <div>
+                  <div class="badge">ICML 2026</div>
+                  <img class="paper-figure-image" src="images/arborkv-pipeline.png" alt="ArborKV method figure">
+                </div>
+              </div>
+              <div class="paper-box-text">
+                <p><span class="author-role-badge">First Author</span><strong>ArborKV: Structure-Aware KV Cache Management for Scaling Tree-based LLM Reasoning</strong></p>
+                <p><strong>Yeqiu Chen</strong><sup>*</sup>, Ziyan Liu<sup>*</sup>, Zhenxin Huang, Runquan Gui, Hong Wang, Lei Liu<sup>†</sup></p>
+                <p>
+                  <a href="https://arxiv.org/pdf/2605.22106"><strong>[Paper]</strong></a>&nbsp;
+                  <a href="#"><strong>[Code]</strong></a>
+                </p>
+                <p class="paper-note">A structure-aware KV cache management framework for branch-based LLM reasoning. It models reasoning-block importance and reduces peak KV memory while retaining reasoning accuracy.</p>
+              </div>
+            </div>
+
+            <div class="paper-box">
+              <div class="paper-box-image">
+                <div>
+                  <div class="badge">Preprint</div>
+                  <img class="paper-figure-image" src="images/semantic-action-framework.png" alt="Semantic-Action Gap method figure">
+                </div>
+              </div>
+              <div class="paper-box-text">
+                <p><span class="author-role-badge">Co-first Author</span><strong>Bridging the Semantic-Action Gap in Visual Token Pruning for Efficient VLA Inference</strong></p>
+                <p>Ziyan Liu<sup>*</sup>, <strong>Yeqiu Chen</strong><sup>*</sup>, Hongyi Cai, Tao Lin, Shuo Yang, Zheng Liu, Bo Zhao</p>
+                <p>
+                  <a href="https://arxiv.org/pdf/2511.16449"><strong>[Paper]</strong></a>&nbsp;
+                  <a href="https://github.com/MINT-SJTU/VLA-Pruner"><strong>[Code]</strong></a>
+                </p>
+                <p class="paper-note">A temporal-aware pruning strategy for reducing visual tokens in VLA inference. The resume reports up to 1.99x acceleration with strong task performance retention.</p>
+              </div>
+            </div>
+
+            <div class="paper-box">
+              <div class="paper-box-image">
+                <div>
+                  <div class="badge">Preprint</div>
+                  <img class="paper-figure-image" src="images/mmpo-hero.png" alt="MMPO method figure">
+                </div>
+              </div>
+              <div class="paper-box-text">
+                <p><span class="author-role-badge">Co-first Author</span><strong>Meta-Cognitive Memory Policy Optimization for Long-Horizon LLM Agents</strong></p>
+                <p>Ziyan Liu<sup>*</sup>, Zhezheng Hao<sup>*</sup>, <strong>Yeqiu Chen</strong><sup>*</sup>, Hong Wang, ..., Wei Xia<sup>†</sup>, Feng Liu</p>
+                <p>
+                  <a href="https://arxiv.org/pdf/2605.30159"><strong>[Paper]</strong></a>&nbsp;
+                  <a href="#"><strong>[Code]</strong></a>
+                </p>
+                <p class="paper-note">Introduces Metacognitive Memory Policy Optimization for long-horizon LLM agents, using belief entropy to provide dense memory-specific supervision and improve long-context reasoning stability.</p>
+              </div>
+            </div>
+
+            <h1 id="other-publications">🗂 Other Publications</h1>
+            <div class="paper-list-item other-pub-item">
+              <p class="other-pub-title"><span class="venue-badge">ICLR 2026</span><strong>Accelerating Eigenvalue Dataset Generation via Chebyshev Subspace Filter</strong></p>
+              <p class="other-pub-authors">Hong Wang, Jie Wang<sup>†</sup>, Jian Luo, Huanshuo Dong, <strong>Yeqiu Chen</strong>, Runmin Jiang, Zhen Huang</p>
+              <p class="other-pub-links">
+                <a class="paper-link-button" href="https://arxiv.org/pdf/2510.23215"><strong>[Paper]</strong></a>
+              </p>
+            </div>
+
+            <div class="paper-list-item other-pub-item">
+              <p class="other-pub-title"><span class="venue-badge">DATE 2026</span><strong>PPA-driven Placement via Adaptive Cluster Constraints Optimization</strong></p>
+              <p class="other-pub-authors">Ziyan Liu, Siyuan Xu, Jie Wang<sup>†</sup>, Zijie Geng, <strong>Yeqiu Chen</strong>, Mingxuan Yuan, Jianye Hao, Feng Wu</p>
+              <p class="other-pub-links">
+                <a class="paper-link-button" href="https://ieeexplore.ieee.org/abstract/document/11539653"><strong>[Paper]</strong></a>
+              </p>
+            </div>
+
+            <div class="paper-list-item other-pub-item">
+              <p class="other-pub-title"><span class="venue-badge">ACS Omega 2023</span><strong>Data-Knowledge-Driven Modeling and Operational Adjustment for the Pharmaceutical Tablet Manufacturing Process via Wet Granulation</strong></p>
+              <p class="other-pub-authors">Zhengsong Wang, Shengnan Tang, Yanqiu Yang<sup>†</sup>, <strong>Yeqiu Chen</strong>, Le Yang</p>
+              <p class="other-pub-links">
+                <a class="paper-link-button" href="https://pubs.acs.org/doi/pdf/10.1021/acsomega.3c02199?ref=article_openPDF"><strong>[Paper]</strong></a>
+              </p>
+            </div>
+
+            <div class="paper-list-item other-pub-item">
+              <p class="other-pub-title"><span class="venue-badge">arXiv 2026</span><strong>FaithRL: Learning to Reason Faithfully through Step-Level Faithfulness Maximization</strong></p>
+              <p class="other-pub-authors">Runquan Gui, Yafu Li<sup>†</sup>, Xiaoye Qu, Ziyan Liu, <strong>Yeqiu Chen</strong>, Yu Cheng</p>
+              <p class="other-pub-links">
+                <a class="paper-link-button" href="https://arxiv.org/pdf/2602.03507"><strong>[Paper]</strong></a>
+              </p>
+            </div>
+
+            <h1 id="educations">📖 Educations</h1>
+            <ul>
+              <li><em>2023.09 - Present</em>, Ph.D. student in Information and Communication Engineering, University of Science and Technology of China.</li>
+              <li><em>2019.09 - 2023.06</em>, B.Sc. in Automation, Northeastern University.</li>
+            </ul>
+
+            <h1 id="awards">🏆 Major Awards</h1>
+            <ul>
+              <li><em>2022</em>, Meritorious Winner, the 38th Interdisciplinary Contest in Modeling (ICM).</li>
+              <li><em>2019 - 2020</em>, National Scholarship.</li>
+              <li><em>2020 - 2021</em>, National Second Prize, the 1st and 2nd National College Student Artificial Intelligence Knowledge Competition.</li>
+              <li><em>2020</em>, National Third Prize, the 12th National College Student Mathematics Competition.</li>
+              <li><em>2020</em>, Second Prize in North China Division, the 15th National Undergraduate Intelligent Car Race.</li>
+              <li><em>2021</em>, Provincial Silver Award, the 7th China International College Students' "Internet+" Innovation and Entrepreneurship Competition.</li>
+            </ul>
+
+            <h1 id="services">🖥️ Professional Services</h1>
+            <ul>
+              <li>Reviewer for NeurIPS 2026, AAAI 2026, and AAAI 2027.</li>
+            </ul>
+          </section>
+        </div>
+      </article>
+    </div>
+  </body>
+</html>
